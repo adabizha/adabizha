@@ -2,7 +2,7 @@
 
 I study Financial Mathematics and Statistics at UC Santa Barbara. I like building web applications and using probability models to answer questions that come up along the way.
 
-## [MoneyButton](https://github.com/adabizha/moneybutton-research) · Prize costs and cash flow
+## [MoneyButton](https://github.com/adabizha/moneybutton-research_project) · Prize costs and cash flow
 
 **Could a game turn a profit over a month and still run out of cash along the way?**
 
@@ -12,7 +12,7 @@ To study the prize rules, I simulated 100 million entries in R. Under the baseli
 
 These are simulated results. MoneyButton has not distributed cash prizes.
 
-[Read the paper](https://github.com/adabizha/moneybutton-research/blob/main/MoneyButton-Study.pdf) · [Explore the R code](https://github.com/adabizha/moneybutton-research/tree/main/R) · [Visit MoneyButton](https://moneybutton.org)
+[Read the paper](https://github.com/adabizha/moneybutton-research_project/blob/main/MoneyButton-Study.pdf) · [Explore the R code](https://github.com/adabizha/moneybutton-research_project/tree/main/R) · [Visit MoneyButton](https://moneybutton.org)
 
 ## What I'm looking for
 
